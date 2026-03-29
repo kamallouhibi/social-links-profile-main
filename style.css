@@ -1,0 +1,104 @@
+.container {
+display: flex;
+min-height: 100vh;
+justify-content: center;
+align-items: center;
+gap: 8px;
+background: var(--color-grey-900, #141414);
+
+
+}
+
+
+#businesscard {
+display: flex;
+max-width: 384px;
+padding: var(--spacing-500, 40px);
+flex-direction: column;
+align-items: center;
+gap: var(--spacing-300, 24px);
+flex: 1 0 0;
+border-radius: 12px;
+background: var(--color-grey-800, #1F1F1F);
+
+
+}
+
+
+.avatar {
+width: 88px;
+height: 88px;
+border-radius: 999px;
+
+}
+
+
+
+
+.fullname {
+align-self: stretch;
+color: var(--color-white, #FFF);
+text-align: center;
+font-family: Inter;
+font-size: var(--font-size-text-preset-1, 24px);
+font-style: normal;
+font-weight: 600;
+line-height: 150%; 
+
+
+}
+
+.location {
+align-self: stretch;
+color: var(--color-green, #C4F82A);
+text-align: center;
+font-family: Inter;
+font-size: var(--font-size-text-preset-2, 14px);
+font-style: normal;
+font-weight: 700;
+line-height: 150%;
+
+}
+
+.occupation {
+align-self: stretch;
+color: var(--color-white, #FFF);
+text-align: center;
+font-family: Inter;
+font-size: var(--font-size-text-preset-2, 14px);
+font-style: normal;
+font-weight: 400;
+line-height: 150%; 
+
+}
+
+
+.social-links {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: var(--spacing-200, 16px);
+align-self: stretch;
+
+}
+
+
+.social-links a {
+  font-family: Inter;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 150%;
+  color: white;
+  background: #333;
+  padding: 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+ 
+
+
+}
+
+
